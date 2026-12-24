@@ -1,53 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="380" viewBox="0 0 840 380" role="img" aria-labelledby="title">
-  <title id="title">Tech stack: React, Node.js, JavaScript, Nix flakes, Nix, Rust, Next.js, GitHub Actions, TypeScript, NixOS, i18next, Tailwind CSS, clap, ESLint, Prettier, Serde, GraphQL, npm, Babel, Koa, reqwest, Tokio, Apollo Client, Ant Design, Yarn workspaces, Relay, Radium, Python, Jest, lint-staged, Nunjucks, Webpack, Flow, D3, React Router, Bash, Docker, Redux, Storybook, Mapbox, Express, Yeoman, Sequelize, SQLite, Lerna, Material Design Lite, PHP</title>
+  <title id="title">Tech stack: Node.js, React, Rust, Next.js, Nix flakes, Nix, TypeScript, JavaScript, GitHub Actions, NixOS, i18next, Tailwind CSS, clap, ESLint, Prettier, Serde, PHP, GraphQL, SQL, WordPress, npm, Babel, Tailscale, Koa, Sequelize, PostgreSQL, Chart.js, reqwest, Tokio, Apollo Client, Ant Design, Yarn workspaces, Relay, Radium, AWS, Herdr, Docker Sandboxes, Docker Compose, Python, Jest, lint-staged, Nunjucks, Webpack, Flow, D3, React Router, Bash, Docker, Redux, Storybook</title>
   <rect x="0.5" y="0.5" width="839" height="379" rx="12" fill="#161b22" stroke="#30363d"/>
   <g font-family='ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace' text-anchor="middle" dominant-baseline="central">
-    <text fill="#ab7df8" x="400.0" y="190.5" font-size="56" font-weight="700">React</text>
-    <text fill="#3fb950" x="372.1" y="129.8" font-size="55" font-weight="700">Node.js</text>
-    <text fill="#4493f8" x="473.3" y="249.5" font-size="52" font-weight="700">JavaScript</text>
-    <text fill="#f0883e" x="651.7" y="174.6" font-size="51" font-weight="700">Nix flakes</text>
-    <text fill="#4493f8" x="263.2" y="205.8" font-size="50" font-weight="700">Nix</text>
-    <text fill="#4493f8" x="254.1" y="258.5" font-size="44" font-weight="700">Rust</text>
-    <text fill="#ab7df8" x="589.9" y="115.3" font-size="44" font-weight="700">Next.js</text>
-    <text fill="#f0883e" x="304.6" y="76.9" font-size="42" font-weight="700">GitHub Actions</text>
-    <text fill="#4493f8" x="462.4" y="298.4" font-size="37" font-weight="700">TypeScript</text>
-    <text fill="#f0883e" x="196.4" y="159.5" font-size="34" font-weight="700">NixOS</text>
-    <text fill="#ab7df8" x="156.0" y="206.0" font-size="27" font-weight="600">i18next</text>
-    <text fill="#ab7df8" x="590.3" y="71.0" font-size="27" font-weight="600">Tailwind CSS</text>
-    <text fill="#3fb950" x="205.0" y="125.3" font-size="27" font-weight="600">clap</text>
-    <text fill="#db61a2" x="685.9" y="217.9" font-size="26" font-weight="600">ESLint</text>
-    <text fill="#db61a2" x="282.6" y="302.0" font-size="25" font-weight="600">Prettier</text>
-    <text fill="#3fb950" transform="translate(126.0 153.5) rotate(-90)" font-size="23" font-weight="400">Serde</text>
-    <text fill="#3fb950" x="686.6" y="245.4" font-size="22" font-weight="400">GraphQL</text>
-    <text fill="#db61a2" x="177.9" y="244.8" font-size="21" font-weight="400">npm</text>
-    <text fill="#db61a2" transform="translate(145.2 262.6) rotate(-90)" font-size="21" font-weight="400">Babel</text>
-    <text fill="#3fb950" x="598.8" y="288.9" font-size="19" font-weight="400">Koa</text>
-    <text fill="#3fb950" transform="translate(85.7 201.8) rotate(-90)" font-size="18" font-weight="400">reqwest</text>
-    <text fill="#3fb950" x="665.1" y="268.8" font-size="18" font-weight="400">Tokio</text>
-    <text fill="#ab7df8" transform="translate(749.0 272.2) rotate(-90)" font-size="17" font-weight="400">Apollo Client</text>
-    <text fill="#ab7df8" transform="translate(701.8 91.4) rotate(-90)" font-size="17" font-weight="400">Ant Design</text>
-    <text fill="#db61a2" x="457.6" y="328.8" font-size="17" font-weight="400">Yarn workspaces</text>
-    <text fill="#ab7df8" x="349.0" y="331.3" font-size="17" font-weight="400">Relay</text>
-    <text fill="#ab7df8" x="652.0" y="289.0" font-size="16" font-weight="400">Radium</text>
-    <text fill="#4493f8" transform="translate(189.0 288.3) rotate(-90)" font-size="15" font-weight="400">Python</text>
-    <text fill="#db61a2" transform="translate(157.6 120.6) rotate(-90)" font-size="15" font-weight="400">Jest</text>
-    <text fill="#db61a2" x="546.9" y="211.5" font-size="14" font-weight="400">lint-staged</text>
-    <text fill="#3fb950" x="414.6" y="45.5" font-size="14" font-weight="400">Nunjucks</text>
-    <text fill="#db61a2" x="289.9" y="324.7" font-size="14" font-weight="400">Webpack</text>
-    <text fill="#db61a2" transform="translate(587.3 318.7) rotate(-90)" font-size="14" font-weight="400">Flow</text>
-    <text fill="#39c5cf" x="296.3" y="169.8" font-size="14" font-weight="400">D3</text>
-    <text fill="#ab7df8" x="503.6" y="39.7" font-size="14" font-weight="400">React Router</text>
-    <text fill="#4493f8" x="617.9" y="212.5" font-size="14" font-weight="400">Bash</text>
-    <text fill="#f0883e" x="737.7" y="134.9" font-size="13" font-weight="400">Docker</text>
-    <text fill="#ab7df8" transform="translate(171.8 279.2) rotate(-90)" font-size="13" font-weight="400">Redux</text>
-    <text fill="#ab7df8" x="648.8" y="308.2" font-size="13" font-weight="400">Storybook</text>
-    <text fill="#39c5cf" transform="translate(125.4 247.3) rotate(-90)" font-size="13" font-weight="400">Mapbox</text>
-    <text fill="#3fb950" transform="translate(103.8 144.4) rotate(-90)" font-size="12" font-weight="400">Express</text>
-    <text fill="#db61a2" x="340.3" y="46.3" font-size="12" font-weight="400">Yeoman</text>
-    <text fill="#3fb950" x="107.6" y="109.1" font-size="12" font-weight="400">Sequelize</text>
-    <text fill="#3fb950" transform="translate(211.7 311.2) rotate(-90)" font-size="12" font-weight="400">SQLite</text>
-    <text fill="#db61a2" x="97.9" y="254.5" font-size="12" font-weight="400">Lerna</text>
-    <text fill="#ab7df8" x="357.6" y="29.7" font-size="12" font-weight="400">Material Design Lite</text>
-    <text fill="#39c5cf" x="264.5" y="171.0" font-size="12" font-weight="400">PHP</text>
+    <text fill="#3fb950" x="400.0" y="190.5" font-size="56" font-weight="700">Node.js</text>
+    <text fill="#ab7df8" x="398.5" y="132.2" font-size="51" font-weight="700">React</text>
+    <text fill="#4493f8" x="423.6" y="248.2" font-size="50" font-weight="700">Rust</text>
+    <text fill="#ab7df8" x="587.1" y="131.6" font-size="49" font-weight="700">Next.js</text>
+    <text fill="#f0883e" x="217.0" y="248.5" font-size="46" font-weight="700">Nix flakes</text>
+    <text fill="#4493f8" x="574.1" y="183.2" font-size="45" font-weight="700">Nix</text>
+    <text fill="#4493f8" x="628.8" y="245.1" font-size="43" font-weight="700">TypeScript</text>
+    <text fill="#4493f8" x="376.7" y="80.8" font-size="43" font-weight="700">JavaScript</text>
+    <text fill="#f0883e" x="480.0" y="296.4" font-size="38" font-weight="700">GitHub Actions</text>
+    <text fill="#f0883e" x="225.6" y="205.3" font-size="31" font-weight="600">NixOS</text>
+    <text fill="#ab7df8" x="219.2" y="173.1" font-size="26" font-weight="600">i18next</text>
+    <text fill="#ab7df8" x="207.3" y="143.8" font-size="26" font-weight="600">Tailwind CSS</text>
+    <text fill="#3fb950" x="650.6" y="172.6" font-size="25" font-weight="600">clap</text>
+    <text fill="#db61a2" x="676.8" y="200.4" font-size="24" font-weight="600">ESLint</text>
+    <text fill="#db61a2" x="571.7" y="85.3" font-size="24" font-weight="600">Prettier</text>
+    <text fill="#3fb950" transform="translate(301.4 310.9) rotate(-90)" font-size="22" font-weight="400">Serde</text>
+    <text fill="#4493f8" x="288.1" y="116.6" font-size="21" font-weight="400">PHP</text>
+    <text fill="#3fb950" x="219.3" y="116.5" font-size="21" font-weight="400">GraphQL</text>
+    <text fill="#4493f8" transform="translate(148.6 202.0) rotate(-90)" font-size="21" font-weight="400">SQL</text>
+    <text fill="#3fb950" x="228.5" y="285.7" font-size="21" font-weight="400">WordPress</text>
+    <text fill="#db61a2" transform="translate(125.0 200.9) rotate(-90)" font-size="20" font-weight="400">npm</text>
+    <text fill="#db61a2" transform="translate(93.5 190.5) rotate(-90)" font-size="20" font-weight="400">Babel</text>
+    <text fill="#f0883e" x="478.3" y="329.1" font-size="20" font-weight="400">Tailscale</text>
+    <text fill="#3fb950" x="700.5" y="173.3" font-size="18" font-weight="400">Koa</text>
+    <text fill="#3fb950" x="562.4" y="57.6" font-size="18" font-weight="400">Sequelize</text>
+    <text fill="#3fb950" x="173.7" y="93.8" font-size="18" font-weight="400">PostgreSQL</text>
+    <text fill="#39c5cf" x="375.8" y="329.1" font-size="18" font-weight="400">Chart.js</text>
+    <text fill="#3fb950" x="127.1" y="119.0" font-size="17" font-weight="400">reqwest</text>
+    <text fill="#3fb950" transform="translate(705.1 123.6) rotate(-90)" font-size="17" font-weight="400">Tokio</text>
+    <text fill="#ab7df8" transform="translate(733.1 143.9) rotate(-90)" font-size="17" font-weight="400">Apollo Client</text>
+    <text fill="#ab7df8" transform="translate(752.5 167.0) rotate(-90)" font-size="16" font-weight="400">Ant Design</text>
+    <text fill="#db61a2" x="213.2" y="312.1" font-size="16" font-weight="400">Yarn workspaces</text>
+    <text fill="#ab7df8" x="367.9" y="47.8" font-size="16" font-weight="400">Relay</text>
+    <text fill="#ab7df8" x="679.9" y="278.8" font-size="16" font-weight="400">Radium</text>
+    <text fill="#f0883e" transform="translate(641.4 86.6) rotate(-90)" font-size="15" font-weight="400">AWS</text>
+    <text fill="#f0883e" x="131.9" y="172.3" font-size="15" font-weight="400">Herdr</text>
+    <text fill="#f0883e" x="254.0" y="48.0" font-size="15" font-weight="400">Docker Sandboxes</text>
+    <text fill="#f0883e" transform="translate(772.2 164.5) rotate(-90)" font-size="15" font-weight="400">Docker Compose</text>
+    <text fill="#4493f8" x="212.4" y="74.2" font-size="15" font-weight="400">Python</text>
+    <text fill="#db61a2" x="148.7" y="291.7" font-size="15" font-weight="400">Jest</text>
+    <text fill="#db61a2" x="607.8" y="325.9" font-size="14" font-weight="400">lint-staged</text>
+    <text fill="#3fb950" transform="translate(64.9 194.3) rotate(-90)" font-size="14" font-weight="400">Nunjucks</text>
+    <text fill="#db61a2" x="427.1" y="44.5" font-size="14" font-weight="400">Webpack</text>
+    <text fill="#db61a2" x="478.9" y="44.8" font-size="14" font-weight="400">Flow</text>
+    <text fill="#39c5cf" x="660.2" y="95.5" font-size="14" font-weight="400">D3</text>
+    <text fill="#ab7df8" transform="translate(789.4 171.5) rotate(-90)" font-size="14" font-weight="400">React Router</text>
+    <text fill="#4493f8" x="84.6" y="149.7" font-size="13" font-weight="400">Bash</text>
+    <text fill="#f0883e" x="523.1" y="36.8" font-size="13" font-weight="400">Docker</text>
+    <text fill="#ab7df8" x="267.5" y="331.4" font-size="13" font-weight="400">Redux</text>
+    <text fill="#ab7df8" transform="translate(48.4 223.3) rotate(-90)" font-size="13" font-weight="400">Storybook</text>
   </g>
 </svg>

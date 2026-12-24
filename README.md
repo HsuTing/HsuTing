@@ -10,5 +10,5 @@ I learn by building things and fixing the tools I use, with upstream fixes to Re
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cloud-dark.svg">
-  <img src="assets/cloud-light.svg" alt="Tech stack: TypeScript, JavaScript, Rust, React, Next.js, Apollo Client, Relay, GraphQL, Node.js, Koa, Express, PostgreSQL, NixOS, Docker, GitHub Actions and more" width="100%">
+  <img src="assets/cloud-light.svg" alt="Word cloud of the languages and tools I work with" width="100%">
 </picture>
